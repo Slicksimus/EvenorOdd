@@ -1,17 +1,10 @@
 #include <stdio.h>
-
 int main(){
-	int x;
-	printf("Enter a positive integer:");
-	scanf("%d", &x);
-	
-	printf("%d is %s", x, (x % 2 == 0) ? "even" : "odd");
-	
-	printf("\nPress Enter to exit...");
-
-    while (getchar() != '\n');
-    getchar();
-    
-	return 0;
-	
+	long long int x;
+	printf("integer to compare: ");
+	scanf("%lld", &x);
+	printf("%lld is %s\nPress ENTER to exit the program...", x, (x & 1) == 1 ? "odd" : "even");
+	getchar();
+	while ((x = getchar()) != '\n' && x != EOF);
+    return 0;
 }
